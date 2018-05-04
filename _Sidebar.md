@@ -1,0 +1,7 @@
+- [[Home]]
+- [[Metadata guidelines]]
+- Data guidelines
+  - [[Data guidelines for record level terms]]
+  - [[Data guidelines for occurrences]]
+  - [[Data guidelines for checklists]]
+  - [[Data guidelines for sampling events]]
