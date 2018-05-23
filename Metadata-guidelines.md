@@ -150,19 +150,21 @@ Should include those who wrote the dataset metadata. In most cases this includes
 
 ### Contact format
 
-- **First name**: `Required`
-- **Last name**: `Required`
-- ~~**Position**~~: `Leave empty`, as this can change throughout time
-- **Organization**: `Required`, use full name, e.g. `Research Institute for Nature and Forest (INBO)`
-- ~~**Address**~~: `Leave empty`, as nobody is going to send a letter
-- ~~**City**~~: `Leave empty`
-- ~~**State/Province**~~: `Leave empty`, not that useful for Belgian datasets
-- **Country**: `Required`, useful at an international scale
-- ~~**Postal code**~~: `Leave empty`
-- ~~**Phone**~~: `Leave empty`
-- **Email**: `Share if available`
-- **Home page**: `Share if available`, to be able to acknowledge involved organizations/projects, this should be the homepage of the organization/project this person is working on, not his/her personal home page (is served by ORCID).
-- **Personnel directory + identifier**: `Share if available`, should be an ORCID
+Item | Status | Remark
+:--- | :---: | ---
+First name | Required | 
+Last name | Required | 
+~~Position~~ | Leave empty | Sometimes hard to assign and can change throughout time
+Organization | Required  | Use full name, e.g. `Research Institute for Nature and Forest (INBO)`
+~~Address~~ | Leave empty | Nobody is going to send a letter
+~~City~~ | Leave empty | 
+~~State/Province~~ | Leave empty | Not that useful for Belgian datasets
+Country | Required | Useful at an international scale
+~~Postal code~~ | Leave empty | 
+~~Phone~~ | Leave empty | 
+Email | Share if available | Main means to contact someone
+Home page  | Share if available | To be able to acknowledge involved organizations/projects, this should be the homepage of the organization/project this person is working on, not his/her personal home page (is served by ORCID).
+Personnel directory + identifier | Share if available | Should be an ORCID
 
 ## Geographic coverage
 
