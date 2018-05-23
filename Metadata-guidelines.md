@@ -1,0 +1,168 @@
+# Terms
+
+Term | Status
+--- | ---
+[Shortname](#shortname) | Required
+[Title](#title) | Required
+[Publishing organization](#publishing-organization) | Required
+[Type](#type) | Required
+[Subtype](#subtype) | Share if available
+[Metadata language](#metadata-language) | Required
+[Data language](#data-language) | Required
+[Update frequency](#update-frequency) | Required
+[Data license](#data-license) | Required
+[Description](#description) | Required
+[Resource contacts](#resource-contacts) | Required
+[Resource creators](#resource-creators) | Required
+[Metadata providers](#metadata-providers) | Required
+
+# Details
+
+## Basic metadata
+
+### Shortname
+
+Format:
+
+- `dbcode-occurrences`: for occurrence and sampling-event datasets (which both contain occurrences)
+- `dbcode-checklist`: for checklist datasets
+
+The use of ~~`dbcode-events`~~ has been discontinued, because datasets might change format (Occurrence Core vs Event Core) and we want the shortname to be stable.
+
+Examples:
+
+```yaml
+watervogels-occurrences # dbcode + occurrences
+vis-inland-occurrences  # dbcode + subset + occurrences
+alien-fishes-checklist  # topic + checklist
+```
+
+### Title
+
+Format:
+
+- `DBCODE - Longer descriptive title of dataset in Flanders, Belgium`
+
+Examples:
+
+```
+ABV - Common breeding birds in Flanders, Belgium
+PINK - Amphibia monitoring for the permanent surveillance of coastal areas in Flanders, Belgium
+```
+
+### Publishing organization
+
+Is automatically set by the IPT.
+
+### Type
+
+Is automatically set by the IPT.
+
+```
+Occurrence
+Sampling event
+Checklist
+```
+
+### Subtype
+
+- `Observation`: for occurrence datasets
+- `Inventory thematic`: for invasive species checklists
+- `Inventory regional`: for regional checklists
+
+### Metadata language
+
+```
+English
+```
+
+### Data language
+
+```
+English
+```
+
+### Update frequency
+
+- `Not planned`: for dead datasets
+- `Annually` or other period: for ongoing monitoring
+- `As needed`: for datasets with irregular updates
+
+### Data license
+
+```
+Public domain (CC0 1.0)
+```
+
+For non-INBO dataset, the license should be discussed with the data owner. License should either be CC0 or CC-BY.
+
+### Description
+
+#### Paragraph 1 `Required`
+
+_Note: this guidelines is not yet completed. Mention data paper reference (+ DOI) + end with something like: "Issues with the dataset can be reported at: https://github.com/trias-project/alien-fishes-checklist"_
+
+#### Paragraph 2 `Share if available`
+
+This paragraph contains information on withheld data, data generalizations and recommendations on data use (e.g. caveats for species modelling):
+
+Examples:
+
+> The following information is not included in the dataset and available upon request: outliers, temperature, speed, accelerometer data, GPS metadata (fix time, number of satellites used, vertical accuracy), bird biometrics data measured during tagging (bill length, bill depth, tarsus length, wing length, body mass), life history data (day of ringing, age, resightings by volunteers), as well as growth data of chicks.
+ 
+> Generalized and/or withheld information: location information is generalized to 5 x 5 km² Universal Transverse Mercator (UTM) grid cells. Observer name, exact XY-coordinates, toponyms, and photographs are not included in the published dataset, but are known in the source database.
+
+> Captured bullfrogs were almost always removed from the environment and humanely killed, while the other occurrences are recorded bycatch, which were released upon catch (see bibliography for detailed descriptions of the methods). Therefore, caution is advised when using these data for trend analysis, distribution range calculation, or other. 
+
+#### Paragraph 3 `Required`
+
+This paragraph contains a standard phrasing (that can be copy/pasted) regarding our open data approach:
+
+For INBO datasets:
+
+> We have released this dataset to the public domain under a Creative Commons Zero waiver. We would appreciate it if you follow the INBO norms for data use (https://www.inbo.be/en/norms-data-use) when using the data. If you have any questions regarding this dataset, don't hesitate to contact us via the contact information provided in the metadata or via https://twitter.com/LifeWatchINBO.
+
+For TrIAS datasets:
+
+> We have released this dataset to the public domain under a Creative Commons Zero waiver. We would appreciate it if you follow the GBIF citation guidelines (https://www.gbif.org/citation-guidelines) when using the data. If you have any questions regarding this dataset, don't hesitate to contact us via the contact information provided in the metadata or via https://twitter.com/trias_project.
+
+#### Paragraph 4 `Share if available`
+
+This paragraph includes an acknowledgement of the funding agency.
+
+Examples:
+
+> The publication of this dataset was supported by the INBO as part of the Flemish contribution to LifeWatch.
+
+> The bird tracking network generating these data is supported by the INBO and VLIZ as part of the Flemish contribution to LifeWatch.
+
+### Resource contacts
+
+The equivalent of corresponding author(s): keep the number of contacts to a minimum (one or two).
+
+### Resource creators
+
+Should include all people who contributed significantly to the dataset. The order of the creators = the order of the authors in the citation. The lead author should be first. We generally put the persons who took care of publishing the dataset last.
+
+### Metadata providers
+
+Should include those who wrote the dataset metadata. In most cases this includes the lead author and the one/two persons who took care of publishing the dataset.
+
+### Contact format
+
+- **First name**: `Required`
+- **Last name**: `Required`
+- ~~**Position**~~: `Leave empty`, as this can change throughout time
+- **Organization**: `Required`, use full name, e.g. `Research Institute for Nature and Forest (INBO)`
+- ~~**Address**~~: `Leave empty`, as nobody is going to send a letter
+- ~~**City**~~: `Leave empty`
+- ~~**State/Province**~~: `Leave empty`, not that useful for Belgian datasets
+- **Country**: `Required`, useful at an international scale
+- ~~**Postal code**~~: `Leave empty`
+- ~~**Phone**~~: `Leave empty`
+- **Email**: `Share if available`
+- **Home page**: `Share if available`, to be able to acknowledge involved organizations/projects, this should be the homepage of the organization/project this person is working on, not his/her personal home page (is served by ORCID).
+- **Personnel directory + identifier**: `Share if available`, should be an ORCID
+
+## Geographic coverage
+
