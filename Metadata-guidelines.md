@@ -102,6 +102,10 @@ For non-INBO dataset, the license should be discussed with the data owner. Licen
 
 _Note: this guidelines is not yet completed. Mention data paper reference (+ DOI) + end with something like: "Issues with the dataset can be reported at: https://github.com/trias-project/alien-fishes-checklist"_
 
+Checklist example:
+
+> The _Checklist of non-native freshwater fishes in Flanders, Belgium_ is a species checklist dataset published by the Research Institute for Nature and Forest (INBO). It contains information on 23 alien fish species occurring in Flemish natural and semi-natural waterbodies, detected in sampling between 1992 and 2006. This species checklist was assessed within the framework of the Freshwater Fish Monitoring Network by Verreycken et al. (2007) and reassessed for Verreycken et al. (2018). Here it is published as a standardized Darwin Core Archive and includes for each species: the scientific name, kingdom, and stable taxon ID (in the taxon core), the Dutch and English vernacular name (in the vernacular names extension), the year of first introduction and last assessment in Flanders (given as a year range in the event date in the distribution extension), coarse habitat information (in the species profile extension) and the pathway(s) of introduction, native range(s), and invasion stage in Flanders (in the description extension). The dataset can be used for researching and managing aquatic invasions or compiling regional and national registries of alien species. Issues with the dataset can be reported at: https://github.com/trias-project/alien-fishes
+
 #### Paragraph 2 `Share if available`
 
 This paragraph contains information on withheld data, data generalizations and recommendations on data use (e.g. caveats for species modelling):
