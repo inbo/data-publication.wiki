@@ -277,3 +277,113 @@ Examples:
 > inventory, alien species, macroinvertebrates, Crustacea, Mollusca, Flanders, Belgium, TrIAS
 
 > juvenile fish, riparian habitat, river bank, spawning ground, foreshore, water management
+
+## Associated parties
+
+...
+
+## Project data
+
+### Title
+
+...
+
+### Identifier
+
+...
+
+### Description
+
+...
+
+### Funding
+
+...
+
+### Study area description
+
+...
+
+### Design description
+
+...
+
+## Sampling methods
+
+### Study extent
+
+...
+
+### Sampling description
+
+...
+
+### Quality control
+
+...
+
+### Step description
+
+...
+
+## Citations
+
+### Resource citation
+
+...
+
+#### Resource citation identifier
+
+...
+
+### Bibliographic citations
+
+...
+
+### Citation format
+
+...
+
+## Collection data
+
+...
+
+## External links
+
+### Resource homepage
+
+...
+
+### Other data formats
+
+...
+
+## Additional metadata
+
+### Date created
+
+...
+
+### Data last published
+
+...
+
+### Resource logo URL
+
+...
+
+### Purpose
+
+...
+
+### Maintenance description
+
+...
+
+### Additional information
+
+...
+
+### Alternative identifiers
+
+...
