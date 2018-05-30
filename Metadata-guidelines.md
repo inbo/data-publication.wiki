@@ -15,10 +15,10 @@ Basic metadata | [Description](#description) | Required
 Basic metadata | [Resource contacts](#resource-contacts) | Required
 Basic metadata | [Resource creators](#resource-creators) | Required
 Basic metadata | [Metadata providers](#metadata-providers) | Required
-Geographic coverage | Bounding box | Required
-Geographic coverage | Description | Required
-Taxonomic coverage | Description | Required
-Taxonomic coverage | Taxa | Required
+Geographic coverage | [Bounding box](#bounding-box) | Required
+Geographic coverage | [Description](#description-1) | Required
+Taxonomic coverage | [Description](#description-2) | Required
+Taxonomic coverage | [Taxa](#taxa) | Required
 
 # Details
 
