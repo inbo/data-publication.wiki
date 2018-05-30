@@ -15,6 +15,8 @@ Term | Status
 [Resource contacts](#resource-contacts) | Required
 [Resource creators](#resource-creators) | Required
 [Metadata providers](#metadata-providers) | Required
+Bounding box | Required
+Description | Required
 
 # Details
 
@@ -172,3 +174,21 @@ Personnel directory + identifier | Share if available | Should be an ORCID
 
 ## Geographic coverage
 
+### Bounding box
+
+- `2.53, 5.94, 50.67, 51.51` for Flanders
+- `2.53, 6.41, 49.49, 51.51` for Belgium
+
+### Description
+
+Keep concise. Bare minimum should be the name of the geographical area: `Flanders, Belgium`. If possible, mention habitats in which species were found.
+
+Examples:
+
+> Riparian habitats along the river Leie in Flanders, Belgium. This 202 km river originates in Pas-de-Calais, France and drains into the river Scheldt in Ghent, Belgium. Sampling occurred in the section between Zulte and Deinze.
+
+> The rivers Grote Nete and Kleine Nete in Flanders, Belgium. The Grote Nete (Big Nete) originates near Hechtel in the province of Limburg, while the Kleine Nete (Small Nete) originates more northwest near Retie in the province of Antwerp. Both rivers flow west and join in Lier (Antwerp), where they continue as the Nete.
+
+> Flanders, Belgium. Most of the data originate from the province of Antwerp, as this province currently holds the main stronghold of the American bullfrog population.
+
+> The tracked birds breed at the southern North Sea coast in three colonies, located in the ports of Zeebrugge (Belgium), Ostend (Belgium) and Vlissingen-Oost (the Netherlands). During the breeding season, their foraging range includes the west of Belgium and the Netherlands, northern France, the North Sea, and the English Channel. The Lesser Black-backed Gulls migrate south in winter, mainly hibernating in the south of Spain, Portugal, and North Africa.
