@@ -1,22 +1,24 @@
 # Terms
 
-Term | Status
---- | ---
-[Shortname](#shortname) | Required
-[Title](#title) | Required
-[Publishing organization](#publishing-organization) | Required
-[Type](#type) | Required
-[Subtype](#subtype) | Share if available
-[Metadata language](#metadata-language) | Required
-[Data language](#data-language) | Required
-[Update frequency](#update-frequency) | Required
-[Data license](#data-license) | Required
-[Description](#description) | Required
-[Resource contacts](#resource-contacts) | Required
-[Resource creators](#resource-creators) | Required
-[Metadata providers](#metadata-providers) | Required
-Bounding box | Required
-Description | Required
+Section | Term | Status
+--- | --- | ---
+Basic metadata | [Shortname](#shortname) | Required
+Basic metadata | [Title](#title) | Required
+Basic metadata | [Publishing organization](#publishing-organization) | Required
+Basic metadata | [Type](#type) | Required
+Basic metadata | [Subtype](#subtype) | Share if available
+Basic metadata | [Metadata language](#metadata-language) | Required
+Basic metadata | [Data language](#data-language) | Required
+Basic metadata | [Update frequency](#update-frequency) | Required
+Basic metadata | [Data license](#data-license) | Required
+Basic metadata | [Description](#description) | Required
+Basic metadata | [Resource contacts](#resource-contacts) | Required
+Basic metadata | [Resource creators](#resource-creators) | Required
+Basic metadata | [Metadata providers](#metadata-providers) | Required
+Geographic coverage | Bounding box | Required
+Geographic coverage | Description | Required
+Taxonomic coverage | Description | Required
+Taxonomic coverage | Taxa | Required
 
 # Details
 
@@ -181,7 +183,9 @@ Personnel directory + identifier | Share if available | Should be an ORCID
 
 ### Description
 
-Keep concise. Bare minimum should be the name of the geographical area: `Flanders, Belgium`. If possible, mention habitats in which species were found.
+Keep concise. Bare minimum should be the name of the geographical area: `Flanders, Belgium`.
+
+- If possible, mention habitats in which species were found.
 
 Examples:
 
@@ -192,3 +196,4 @@ Examples:
 > Flanders, Belgium. Most of the data originate from the province of Antwerp, as this province currently holds the main stronghold of the American bullfrog population.
 
 > The tracked birds breed at the southern North Sea coast in three colonies, located in the ports of Zeebrugge (Belgium), Ostend (Belgium) and Vlissingen-Oost (the Netherlands). During the breeding season, their foraging range includes the west of Belgium and the Netherlands, northern France, the North Sea, and the English Channel. The Lesser Black-backed Gulls migrate south in winter, mainly hibernating in the south of Spain, Portugal, and North Africa.
+
