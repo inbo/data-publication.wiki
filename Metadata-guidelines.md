@@ -19,6 +19,9 @@ Geographic coverage | [Bounding box](#bounding-box) | Required
 Geographic coverage | [Description](#description-1) | Required
 Taxonomic coverage | [Description](#description-2) | Required
 Taxonomic coverage | [Taxa](#taxa) | Required
+Temporal coverage | [Temporal coverage](#temporal-coverage) | Required
+Keywords | [GBIF provided keywords](#gbif-provided-keywords) | Required
+Keywords | [Free keywords](#free-keywords) | Required
 
 # Details
 
@@ -227,3 +230,50 @@ Example:
 > - **Phylum**: Chordata, Arthropoda
 > - **Class**: Actinopterygii (ray-finned fishes),  Amphibia (amphibians),  Crustacea (Crustaceans),  Insecta (insects)
 > - **Species**: Lithobates catesbeianus (American bullfrog)
+
+## Temporal coverage
+
+Use `Temporal coverage type` = `Date range` and populate with the minimum and maximum date (in [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) `YYYY-MM-DD` ) derived from the data. If a dataset has logical temporal subsets, those could be provided in `Living time period`.
+
+Example:
+
+> - **Start Date / End Date**: 2013-05-17 / 2016-08-31
+> - **Living Time Period**: breeding season 2013
+> - **Living Time Period**: migration/wintering season 2013-2014
+> - **Living Time Period**: breeding season 2014
+> - **Living Time Period**: migration/wintering season 2014-2015
+
+## Keywords
+
+### GBIF provided keywords
+
+Automatically added by the IPT:
+
+- `GBIF Dataset Type Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_type.xml`
+- `GBIF Dataset Subtype Vocabulary: http://rs.gbif.org/vocabulary/gbif/dataset_subtype.xml`
+
+### Free keywords
+
+- Use thesaurus `n/a`
+- Keywords should only use capital letters where required
+- Restrict to a maximum of 10 keywords
+
+Keywords to avoid:
+
+- `open data`: too general, applies to every dataset
+
+Keywords to include (in order):
+
+- Keywords from related article, if applicable
+- Sampling focus: `alien species`, `juvenile fish`, `riparian habitat`
+- Taxonomic group: `fishes`
+- Region: `Flanders, Belgium`
+- Project: `TrIAS`
+
+Examples:
+
+> movement ecology, bird migration, bird tracking, GPS tracking, Lesser Black-backed Gull, Herring Gull, LifeWatch, UvA-BiTS
+
+> inventory, alien species, macroinvertebrates, Crustacea, Mollusca, Flanders, Belgium, TrIAS
+
+> juvenile fish, riparian habitat, river bank, spawning ground, foreshore, water management
