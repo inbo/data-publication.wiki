@@ -2,7 +2,7 @@
 
 Term | Status
 --- | ---
-[type](#type) | Required (for occurrence datasets)
+[type](#type) | Required *
 [modified](#modified) | Do not populate
 [language](#language) | Required
 [license](#license) | Required
@@ -12,15 +12,17 @@ Term | Status
 [references](#references) | Share if available
 [institutionID](#institutionid) | Avoid use
 [collectionID](#collectionid) | Do not populate
-[datasetID](#datasetid) | Required (on second publication)
+[datasetID](#datasetid) | Required *
 [institutionCode](#institutioncode) | Required
 [collectionCode](#collectioncode) | Strongly recommended
 [datasetName](#datasetname) | Required
 [ownerInstitutioncode](#ownerInstitutionCode) | Do not populate
 [basisOfRecord](#basisofrecord) | Required
-[informationWithheld](#informationwithheld) | Strongly recommended is information is withheld
-[dataGeneralizations](#datageneralizations) | Required if data are generalized
+[informationWithheld](#informationwithheld) | Strongly recommended *
+[dataGeneralizations](#datageneralizations) | Required *
 [dynamicProperties](#dynamicproperties) | Avoid use
+
+* Conditional, see Details section
 
 # Details
 
