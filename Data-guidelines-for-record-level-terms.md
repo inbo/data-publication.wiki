@@ -6,7 +6,7 @@ Term | Status
 [modified](#modified) | Do not populate
 [language](#language) | Required
 [license](#license) | Required
-[rightsHolder](#rightsHolder) | Required
+[rightsHolder](#rightsholder) | Required
 [accessRights](#accessRights) | Strongly recommended
 [bibliographicCitation](#bibliographicCitation) | Do not populate
 [references](#references) | Share if available
