@@ -7,20 +7,20 @@ Term | Status
 [language](#language) | Required
 [license](#license) | Required
 [rightsHolder](#rightsholder) | Required
-[accessRights](#accessRights) | Strongly recommended
-[bibliographicCitation](#bibliographicCitation) | Do not populate
+[accessRights](#accessrights) | Strongly recommended
+[bibliographicCitation](#bibliographiccitation) | Do not populate
 [references](#references) | Share if available
-[institutionID](#institutionID) | Avoid use
-[collectionID](#collectionID) | Do not populate
-[datasetID](#datasetID) | Required (on second publication)
-[institutionCode](#institutionCode) | Required
-[collectionCode](#collectionCode) | Strongly recommended
-[datasetName](#datasetName) | Required
-[ownerInstitutionCode](#ownerInstitutionCode) | Do not populate
-[basisOfRecord](#basisOfRecord) | Required
-[informationWithheld](#informationWithheld) | Strongly recommended is information is withheld
-[dataGeneralizations](#dataGeneralizations) | Required if data are generalized
-[dynamicProperties](#dynamicProperties) | Avoid use
+[institutionID](#institutionid) | Avoid use
+[collectionID](#collectionid) | Do not populate
+[datasetID](#datasetid) | Required (on second publication)
+[institutionCode](#institutioncode) | Required
+[collectionCode](#collectioncode) | Strongly recommended
+[datasetName](#datasetname) | Required
+[ownerInstitutioncode](#ownerInstitutionCode) | Do not populate
+[basisOfRecord](#basisofrecord) | Required
+[informationWithheld](#informationwithheld) | Strongly recommended is information is withheld
+[dataGeneralizations](#datageneralizations) | Required if data are generalized
+[dynamicProperties](#dynamicproperties) | Avoid use
 
 # Details
 
