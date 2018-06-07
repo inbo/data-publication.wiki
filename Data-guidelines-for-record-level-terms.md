@@ -89,7 +89,7 @@ We hardly have any collection information, so do not populate
 
 ## datasetID 
 
-Should be the full URL DOI of the dataset. Is generated after first publication of the dataset on GBIF.
+Should be the full URL DOI of the dataset. Is generated after first publication of the dataset on GBIF, so can only be included on second publication.
 
 Examples:
 
