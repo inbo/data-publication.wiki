@@ -54,8 +54,8 @@ http://creativecommons.org/publicdomain/zero/1.0/
 Organization who has the rights to the data and in the case of multiple rights holder, the organization who managed/made the decision to release those rights under CC0. Is often the same as publishing organization. Should be a single organization. 
 
 * `INBO` - for INBO datasets
-* acronym of publishing organization - for other datasets
-  * example: `BGM` for Botanical Garden Meise
+* Acronym of publishing organization - for other datasets
+  * Example: `BGM` for Botanical Garden Meise
 
 ## accessRights 
 
