@@ -46,7 +46,7 @@ en
 ## license 
 
 ```
-http://creativecommons.org/publicdomain/zero/1.0/”
+http://creativecommons.org/publicdomain/zero/1.0/
 ```
 
 ## rightsHolder 
