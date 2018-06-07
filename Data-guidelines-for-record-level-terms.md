@@ -101,8 +101,8 @@ Examples:
 Acronym of the organization who is custodian of the data. Should be the same as rightsholder. Should be a single organization.
 
 * `INBO` - for INBO datasets
-* acronym of publishing organization - for other datasets
-  * example: `BGM` for Botanical Garden Meise
+* Acronym of publishing organization - for other datasets
+  * Example: `BGM` for Botanical Garden Meise
 
 ## collectionCode 
 
