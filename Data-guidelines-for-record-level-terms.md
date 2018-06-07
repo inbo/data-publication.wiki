@@ -14,7 +14,7 @@ Term | Status
 [collectionID](#collectionid) | Do not populate
 [datasetID](#datasetid) | Required *
 [institutionCode](#institutioncode) | Required
-[collectionCode](#collectioncode) | Strongly recommended
+[collectionCode](#collectioncode) | Strongly recommended *
 [datasetName](#datasetname) | Required
 [ownerInstitutioncode](#ownerInstitutionCode) | Do not populate
 [basisOfRecord](#basisofrecord) | Required
@@ -22,7 +22,7 @@ Term | Status
 [dataGeneralizations](#datageneralizations) | Required *
 [dynamicProperties](#dynamicproperties) | Avoid use
 
-* Conditional, see Details section
+`*` Conditional, see Details section
 
 # Details
 
