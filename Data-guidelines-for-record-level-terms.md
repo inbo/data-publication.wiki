@@ -120,7 +120,7 @@ UvA-BiTS
 
 ## datasetName 
 
-Title of the published dataset (same as [title in metadata](https://github.com/inbo/data-publication/wiki/Metadata-guidelines#title). Is useful as a human readable name of originating dataset in aggregated data.
+Title of the published dataset (same as [title in metadata](https://github.com/inbo/data-publication/wiki/Metadata-guidelines#title)). Is useful as a human readable name of originating dataset in aggregated data.
 
 ## ownerInstitutionCode 
 
