@@ -16,7 +16,7 @@ Term | Status
 [institutionCode](#institutioncode) | Required
 [collectionCode](#collectioncode) | Strongly recommended *
 [datasetName](#datasetname) | Required
-[ownerInstitutioncode](#ownerInstitutionCode) | Do not populate
+[ownerInstitutioncode](#ownerinstitutioncode) | Do not populate
 [basisOfRecord](#basisofrecord) | Required
 [informationWithheld](#informationwithheld) | Strongly recommended *
 [dataGeneralizations](#datageneralizations) | Required *
