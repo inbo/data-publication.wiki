@@ -67,7 +67,7 @@ For INBO datasets we use this term (cf. VertNet) to link our norms for data use
 
 ## bibliographicCitation
 
-This field should not be used, it just stuffs the record with a citation that is easily outdated. Metadata is the place for citation. For checklists, the only valid use of this term is to indicate the source of the taxon record (a field “source” is not available in the taxon core, in contrast with distribution extension)
+This field should not be used, it just stuffs the record with a citation that is easily outdated. Metadata is the place for citation. For checklists, the only valid use of this term is to indicate the source of the taxon record (a field `source` is not available in the taxon core, in contrast with distribution extension).
  
 ## references 
 
