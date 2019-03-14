@@ -3,20 +3,20 @@
 Term | Status
 --- | ---
 [type](#type) | Required *
-[modified](#modified) | Do not populate
+[modified](#modified) | Do not use
 [language](#language) | Required
 [license](#license) | Required
 [rightsHolder](#rightsholder) | Required
 [accessRights](#accessrights) | Strongly recommended
-[bibliographicCitation](#bibliographiccitation) | Do not populate
+[bibliographicCitation](#bibliographiccitation) | Do not use
 [references](#references) | Share if available
 [institutionID](#institutionid) | Avoid use
-[collectionID](#collectionid) | Do not populate
+[collectionID](#collectionid) | Do not use
 [datasetID](#datasetid) | Required *
 [institutionCode](#institutioncode) | Required
 [collectionCode](#collectioncode) | Strongly recommended *
 [datasetName](#datasetname) | Required
-[ownerInstitutioncode](#ownerinstitutioncode) | Do not populate
+[ownerInstitutioncode](#ownerinstitutioncode) | Do not use
 [basisOfRecord](#basisofrecord) | Required
 [informationWithheld](#informationwithheld) | Strongly recommended *
 [dataGeneralizations](#datageneralizations) | Required *
@@ -67,7 +67,7 @@ For INBO datasets we use this term (cf. VertNet) to link our norms for data use
 
 ## bibliographicCitation
 
-This field should not be populated, it just stuffs the record with a citation that is easily outdated. Metadata is the place for citation. For checklists, the only valid use of this term is to indicate the source of the taxon record (a field “source” is not available in the taxon core, in contrast with distribution extension)
+This field should not be used, it just stuffs the record with a citation that is easily outdated. Metadata is the place for citation. For checklists, the only valid use of this term is to indicate the source of the taxon record (a field “source” is not available in the taxon core, in contrast with distribution extension)
  
 ## references 
 
@@ -85,7 +85,7 @@ There is no single, widely-used registry for institutions, so avoid use.
 
 ## collectionID 
 
-We hardly have any collection information, so do not populate
+We hardly have any collection information, so do not use.
 
 ## datasetID 
 
@@ -124,7 +124,7 @@ Title of the published dataset (same as [title in metadata](https://github.com/i
 
 ## ownerInstitutionCode 
 
-Do not populate this field, it is too similar in definition to rightsHolder
+Do not use this field, it is too similar in definition to rightsHolder.
 
 ## basisOfRecord 
 
