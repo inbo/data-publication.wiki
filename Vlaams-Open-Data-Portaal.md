@@ -1,5 +1,3 @@
-# Vlaams Open Data Portaal
-
 Our IPT datasets are discoverable via the [Vlaams Open Data Portaal (VODAP)](http://opendata.vlaanderen.be/organization/inbo). This information is pulled automatically from the [DCAT feed of our IPT](https://data.inbo.be/ipt/dcat) and includes:
 
 * `dcat:Catalog` (one): the list of published datasets on the IPT
