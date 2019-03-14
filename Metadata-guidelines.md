@@ -155,6 +155,8 @@ The equivalent of corresponding author(s): keep the number of contacts to a mini
 
 Should include all people who contributed significantly to the dataset. The order of the creators = the order of the authors in the citation. The lead author should be first. We generally put the persons who took care of publishing the dataset last.
 
+_Note: the form requires a first name + last name, making it difficult to add non-person contributors (e.g. `all butterfly recorders`, which is included in the [IPT](https://ipt.inbo.be/resource?r=dagvlinders-natuurpunt-occurrences#citation) but dropped in [GBIF](https://www.gbif.org/dataset/1f968e89-ca96-4065-91a5-4858e736b5aa#citation)). Therefore, try to have all involved organizations represented via a person._
+
 ### Metadata providers
 
 Should include those who wrote the dataset metadata. In most cases this includes the lead author and the one/two persons who took care of publishing the dataset.
@@ -280,7 +282,7 @@ Examples:
 
 ## Associated parties
 
-...
+Leave empty. Add involved people as resource creators instead.
 
 ## Project data
 
