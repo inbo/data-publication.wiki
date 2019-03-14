@@ -156,4 +156,4 @@ Coordinates are generalized to a 5x5km UTM grid
 
 ## dynamicProperties 
 
-Avoid use, use [measurements or facts extension](https://tools.gbif.org/dwca-validator/extension.do?id=dwc:MeasurementOrFact) instead.
+Avoid use. Use [measurements or facts extension](http://rs.gbif.org/extension/dwc/measurements_or_facts.xml) instead. If included, format as JSON.
