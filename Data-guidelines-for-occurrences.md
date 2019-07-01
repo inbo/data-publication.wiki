@@ -3,6 +3,8 @@
 Term | Status
 --- | ---
 [occurrenceID](#occurrenceID) | Required
+[locality](#locality) | Share if available
+[verbatimLocality](#verbatimLocality) | Do not use
 
 # Details
 
@@ -10,4 +12,10 @@ Term | Status
 
 Should be globally unique and ideally stable.
 
+## locality
 
+Place name or locality description. Can be verbatim or corrected.
+
+## verbatimLocality
+
+We previously used this field to to indicate that locality information was not cleaned. Since this field doesn't end up in GBIF csv downloads, we now recommend to use `locality` instead.
