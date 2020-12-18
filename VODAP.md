@@ -10,27 +10,7 @@ Our IPT DCAT feed always reflects the last published information. If information
 
 ## DCAT harvesting
 
-Our IPT DCAT feed is harvested monthly by VOCAB. INBO admins at VOCAB will receive an email for each harvest. **No manual maintenance is required.** However, if updates need to be made:
-
-To update the settings:
-
-1. Login at [VODAP](http://opendata.vlaanderen.be/)
-2. Go to <http://opendata.vlaanderen.be/harvest/inbo-dcat>
-3. Click `Beheer` (requires INBO admin rights at VOCAB)
-4. Click `Bewerk` to update metadata
-5. Set `Bron type` to `Generic DCAT RDF Harvester`
-6. Set `Configuratie` to (`email_reporting` can also be set to `on_error`):
-    ```json
-    {
-        "rdf_format":"application/rdf+xml",
-        "email_reporting":"always"
-    }
-    ```
-7. Save
-
-To manually trigger a harvest, go to <http://opendata.vlaanderen.be/harvest/inbo-dcat>, click `Beheer` and then `Reharvest`.
-
-To update the organization page, go to <http://opendata.vlaanderen.be/organization/inbo> and click `Beheer`.
+Our IPT DCAT feed is harvested daily by VOCAB (in https://metadata.vlaanderen.be/). **No manual maintenance is required.** Only Informatie Vlaanderen can manage these. In case of issues, contact Dirk De Baere of Mathias De Schrijver.
 
 ## DCAT-AP validation
 
