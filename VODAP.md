@@ -1,4 +1,4 @@
-Our IPT datasets are discoverable via [GeoNetwork](https://metadata.vlaanderen.be/srv/dut/catalog.search#/search?facet.q=sourceCatalog%2F5e74246d-cf35-4944-989a-991d1920c86e) and the [Vlaams Open Data Portaal (VODAP)](http://opendata.vlaanderen.be/organization/inbo). This information is pulled automatically from the [DCAT feed of our IPT](https://data.inbo.be/ipt/dcat) and includes:
+Our IPT datasets are discoverable via [GeoNetwork](https://metadata.vlaanderen.be/srv/dut/catalog.search#/search?facet.q=sourceCatalog%2F5e74246d-cf35-4944-989a-991d1920c86e) and the [Vlaams Open Data Portaal (VODAP)](https://opendata.vlaanderen.be/organization/research_institute_for_nature_and_forest_inbo). This information is pulled automatically from the [DCAT feed of our IPT](https://data.inbo.be/ipt/dcat) and includes:
 
 * `dcat:Catalog` (one): the list of published datasets on the IPT
 * `dcat:Dataset` (many): metadata for each dataset
