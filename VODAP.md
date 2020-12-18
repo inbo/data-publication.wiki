@@ -1,4 +1,4 @@
-Our IPT datasets are discoverable via the [Vlaams Open Data Portaal (VODAP)](http://opendata.vlaanderen.be/organization/inbo). This information is pulled automatically from the [DCAT feed of our IPT](https://data.inbo.be/ipt/dcat) and includes:
+Our IPT datasets are discoverable via the [GeoNetwork](https://metadata.vlaanderen.be/) and the [Vlaams Open Data Portaal (VODAP)](http://opendata.vlaanderen.be/organization/inbo). This information is pulled automatically from the [DCAT feed of our IPT](https://data.inbo.be/ipt/dcat) and includes:
 
 * `dcat:Catalog` (one): the list of published datasets on the IPT
 * `dcat:Dataset` (many): metadata for each dataset
@@ -10,7 +10,7 @@ Our IPT DCAT feed always reflects the last published information. If information
 
 ## DCAT harvesting
 
-Our IPT DCAT feed is harvested daily by VOCAB (in https://metadata.vlaanderen.be/). **No manual maintenance is required.** Only Informatie Vlaanderen can manage these. In case of issues, contact Dirk De Baere of Mathias De Schrijver.
+Our IPT DCAT feed is harvested daily by GeoNetwerk, a copy of which is pushed daily to VOCAB. **No manual maintenance is required.** Only Informatie Vlaanderen can manage these. In case of issues, contact Dirk De Baere of Mathias De Schrijver.
 
 ## DCAT-AP validation
 
