@@ -1,5 +1,6 @@
 - [[Home]]
 - [[Metadata guidelines]]
+  - [[Basic metadata]]
 - Data guidelines
   - [[Data guidelines for record level terms]]
   - [[Data guidelines for occurrences]]
