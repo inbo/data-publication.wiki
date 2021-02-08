@@ -1,7 +1,7 @@
 # Terms
 
 Term | Status
---- | ---
+:--- | :---
 [Shortname](#shortname) | Required
 [Title](#title) | Required
 [Publishing organization](#publishing-organization) | Required
@@ -98,7 +98,7 @@ The description acts as the abstract for the dataset: it should allow the user t
 The description is divided in 4 paragraphs:
 
 Paragraph | Content | Status
---- | --- | ---
+:--- | :--- | :---
 1 | Description of the dataset | Required
 2 | Generalized and/or withheld information | Share if available
 3 | Terms of use | Required
