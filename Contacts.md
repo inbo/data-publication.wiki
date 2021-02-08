@@ -1,4 +1,4 @@
-_Note: this page is not finalized yet_
+_Note: this page is not yet finalized_
 
 # Terms
 
