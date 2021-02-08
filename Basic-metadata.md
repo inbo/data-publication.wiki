@@ -17,41 +17,33 @@ Term | Status
 
 ## Shortname
 
-Format:
-
-- `dbcode-occurrences`: for occurrence and sampling-event datasets (which both contain occurrences)
-- `dbcode-checklist`: for checklist datasets
-
-The use of ~~`dbcode-events`~~ has been discontinued, because datasets might change format (Occurrence Core vs Event Core) and we want the shortname to be stable.
-
-Examples:
+The shortname is used to reference the dataset on the IPT or GitHub (it is part of the URL). It should be lowercase, hyphenated and stable. It cannot be changed once the dataset is created. For occurrence datasets the shortname generally starts with the name of the originating database, so datasets of the same origin appear together (`meetnetten-`, `vis-`). The shortname always ends with the dataset type (`-occurrences` or `-checklist`). The use of `-events` has been discontinued, because datasets might change format (Occurrence Core vs Event Core).
 
 ```yaml
-watervogels-occurrences # dbcode + occurrences
-vis-inland-occurrences  # dbcode + subset + occurrences
-alien-fishes-checklist  # topic + checklist
+watervogels-occurrences                  # db + occurrences
+vis-inland-occurrences                   # db + subset + occurrences
+meetnetten-amfibieen-fuiken-occurrences  # db + subset + subset + occurrences
+alien-fishes-checklist                   # topic + checklist
 ```
 
 ## Title
 
-Format:
+The title is a human readable name for the dataset, succinctly describing its scope and with capitalization where necessary. It always ends with the geographic scope (`... in Flanders, Belgium`). For occurrence datasets the title generally starts with the name of the originating database, followed by space hyphen space, so datasets of the same origin appear together (`Meetnetten.be - ...`, `VIS - ...`, `Waarnemingen.be - ...`).
 
-- `DBCODE - Longer descriptive title of dataset in Flanders, Belgium`
-
-Examples:
-
-```
-ABV - Common breeding birds in Flanders, Belgium
-PINK - Amphibia monitoring for the permanent surveillance of coastal areas in Flanders, Belgium
+```yaml
+Watervogels - Wintering waterbirds in Flanders, Belgium         # watervogels-occurrences
+VIS - Fishes in inland waters in Flanders, Belgium              # vis-inland-occurrences
+Meetnetten.be - Fyke counts for Amphibia in Flanders, Belgium   # meetnetten-amfibieen-fuiken-occurrences
+Checklist of non-native freshwater fishes in Flanders, Belgium  # alien-fishes-checklist
 ```
 
 ## Publishing organization
 
-Is automatically set by the IPT.
+Is set by the IPT when registering the dataset and cannot be changed later.
 
 ## Type
 
-Is automatically set by the IPT.
+Is set by the IPT when creating a dataset and cannot be changed later.
 
 ```
 Occurrence
@@ -61,9 +53,13 @@ Checklist
 
 ## Subtype
 
-- `Observation`: for occurrence datasets
-- `Inventory thematic`: for invasive species checklists
-- `Inventory regional`: for regional checklists
+A dropdown menu:
+
+```yaml
+Observation         # For occurrence datasets (monitoring, citizen science, sensors, ...)
+Inventory thematic  # For invasive species checklists
+Inventory regional  # For regional checklists
+```
 
 ## Metadata language
 
@@ -79,19 +75,25 @@ English
 
 ## Update frequency
 
-- `Not planned`: for dead datasets
-- `Annually` or other period: for ongoing monitoring
-- `As needed`: for datasets with irregular updates
+A dropdown menu:
+
+```
+Not planned # For datasets that are no longer updated
+As needed   # For datasets with irregular updates
+Annually    # Or similar, for ongoing monitoring
+```
 
 ## Data license
+
+All INBO datasets are published under Creative Commons Zero (see [data policy](https://www.vlaanderen.be/inbo/en-gb/open-data-policy/)). For other publishing organizations, the license should be discussed with the data owner, but note that GBIF only allows [three licenses](https://www.gbif.org/terms).
 
 ```
 Public domain (CC0 1.0)
 ```
 
-For non-INBO dataset, the license should be discussed with the data owner. License should either be CC0 or CC-BY.
-
 ## Description
+
+The description acts as the abstract of the dataset. It is often the only descriptive metadata that appears on metadata portals, such as [PURE](https://www.vlaanderen.be/inbo/datasets/meetnettenbe-fyke-counts-for-amphibia-in-flanders-belgium/detail) or the [Flemish Open Data Portal](https://opendata.vlaanderen.be/dataset/meetnetten-be-fyke-counts-for-amphibia-in-flanders-belgium) and should allow the user to understand the origin, scope, and terms of use.
 
 ### Paragraph 1 `Required`
 
