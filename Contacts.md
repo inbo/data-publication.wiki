@@ -7,6 +7,7 @@ Term | Status
 [Resource contacts](#resource-contacts) | Required
 [Resource creators](#resource-creators) | Required
 [Metadata providers](#metadata-providers) | Required
+[Associated parties](#associated-parties) | Do not use
 
 # Details
 
@@ -23,6 +24,10 @@ _Note: the form requires a first name + last name, making it difficult to add no
 ### Metadata providers
 
 Should include those who wrote the dataset metadata. In most cases this includes the lead author and the one/two persons who took care of publishing the dataset.
+
+## Associated parties
+
+Leave empty. Add involved people as resource creators instead.
 
 ### Contact format
 
