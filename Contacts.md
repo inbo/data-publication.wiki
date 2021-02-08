@@ -1,6 +1,6 @@
 _Note: this page is not finalized yet_
 
-## Terms
+# Terms
 
 Term | Status
 :--- | :---
@@ -8,7 +8,7 @@ Term | Status
 [Resource creators](#resource-creators) | Required
 [Metadata providers](#metadata-providers) | Required
 
-## Details
+# Details
 
 ### Resource contacts
 
