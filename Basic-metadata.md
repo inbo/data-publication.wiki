@@ -56,7 +56,7 @@ Checklist
 A dropdown menu:
 
 ```yaml
-Observation         # For occurrence datasets (monitoring, citizen science, sensors, ...)
+Observation         # For INBO occurrence datasets (monitoring, citizen science, machine observations)
 Inventory thematic  # For invasive species checklists
 Inventory regional  # For regional checklists
 ```
