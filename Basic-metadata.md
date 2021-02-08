@@ -85,7 +85,7 @@ Annually    # Or similar, for ongoing monitoring
 
 ## Data license
 
-All INBO datasets are published under Creative Commons Zero (see [data policy](https://www.vlaanderen.be/inbo/en-gb/open-data-policy/)). For other publishing organizations, the license should be discussed with the data owner, but note that GBIF only allows [three licenses](https://www.gbif.org/terms).
+All INBO datasets are published under Creative Commons Zero (see [data policy](https://www.vlaanderen.be/inbo/en-gb/open-data-policy/)). For other publishing organizations, this should be discussed, but note that GBIF only allows [three licenses](https://www.gbif.org/terms).
 
 ```
 Public domain (CC0 1.0)
