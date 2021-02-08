@@ -93,46 +93,61 @@ Public domain (CC0 1.0)
 
 ## Description
 
-The description acts as the abstract of the dataset. It is often the only descriptive metadata that appears on metadata portals, such as [PURE](https://www.vlaanderen.be/inbo/datasets/meetnettenbe-fyke-counts-for-amphibia-in-flanders-belgium/detail) or the [Flemish Open Data Portal](https://opendata.vlaanderen.be/dataset/meetnetten-be-fyke-counts-for-amphibia-in-flanders-belgium) and should allow the user to understand the origin, scope, and terms of use.
+The description acts as the abstract for the dataset: it should allow the user to understand its origin, scope, and terms of use. It is often the only descriptive metadata that appears on metadata portals, such as [PURE](https://www.vlaanderen.be/inbo/datasets/meetnettenbe-fyke-counts-for-amphibia-in-flanders-belgium/detail) or the [Flemish Open Data Portal](https://opendata.vlaanderen.be/dataset/meetnetten-be-fyke-counts-for-amphibia-in-flanders-belgium).
 
-### Paragraph 1 `Required`
+The description is divided in 4 paragraphs:
 
-_Note: this guidelines is not yet completed. Mention data paper reference (+ DOI) + end with something like: "Issues with the dataset can be reported at https://github.com/trias-project/alien-fishes-checklist"_
+Paragraph | Content | Status
+--- | --- | ---
+1 | Description of the dataset | Required
+2 | Generalized and/or withheld information | Share if available
+3 | Terms of use | Required
+4 | Project/funding acknowledgement | Strongly recommended
 
-Checklist example:
+### Paragraph 1
 
-> The _Checklist of non-native freshwater fishes in Flanders, Belgium_ is a species checklist dataset published by the Research Institute for Nature and Forest (INBO). It contains information on 23 alien fish species occurring in Flemish natural and semi-natural waterbodies, detected in sampling between 1992 and 2006. This species checklist was assessed within the framework of the Freshwater Fish Monitoring Network by Verreycken et al. (2007) and reassessed for Verreycken et al. (2018). Here it is published as a standardized Darwin Core Archive and includes for each species: the scientific name, kingdom, and stable taxon ID (in the taxon core), the Dutch and English vernacular name (in the vernacular names extension), the year of first introduction and last assessment in Flanders (given as a year range in the event date in the distribution extension), coarse habitat information (in the species profile extension) and the pathway(s) of introduction, native range(s), and invasion stage in Flanders (in the description extension). The dataset can be used for researching and managing aquatic invasions or compiling regional and national registries of alien species. Issues with the dataset can be reported at https://github.com/trias-project/alien-fishes
+Paragraph 1 describes the dataset and has the following structure:
 
-### Paragraph 2 `Share if available`
+- First sentence: `Dataset title is a x type dataset published by y`. Reference the data paper if applicable:
 
-This paragraph contains information on withheld data, data generalizations and recommendations on data use (e.g. caveats for species modelling):
+    > ... Forest (INBO) and described (v5.5) in Stienen et al. 2016 (http://doi.org/10.3897/zookeys.555.6173).
 
-Examples:
+- More loose description of context, including geographic, temporal and taxonomic scope.
+- Indicate standardization to Darwin Core Archive and describe most relevant fields: `Here it is published as a standardized Darwin Core Archive and includes ...`
+- Last sentence with GitHub link: `Issues with the dataset can be reported at z` 
 
-> The following information is not included in the dataset and available upon request: outliers, temperature, speed, accelerometer data, GPS metadata (fix time, number of satellites used, vertical accuracy), bird biometrics data measured during tagging (bill length, bill depth, tarsus length, wing length, body mass), life history data (day of ringing, age, resightings by volunteers), as well as growth data of chicks.
- 
-> Generalized and/or withheld information: location information is generalized to 5 x 5 km² Universal Transverse Mercator (UTM) grid cells. Observer name, exact XY-coordinates, toponyms, and photographs are not included in the published dataset, but are known in the source database.
+Occurrence dataset [example](https://ipt.inbo.be/resource?r=meetnetten-amfibieen-fuiken-occurrences):
 
-> Captured bullfrogs were almost always removed from the environment and humanely killed, while the other occurrences are recorded bycatch, which were released upon catch (see bibliography for detailed descriptions of the methods). Therefore, caution is advised when using these data for trend analysis, distribution range calculation, or other. 
+> Meetnetten.be - Fyke counts for Amphibia in Flanders, Belgium **is a sampling event dataset published by** the Research Institute of Nature and Forest (INBO). It is part of the Meetnetten.be suite of monitoring networks for priority species in Flanders, in which data are collected at fixed locations using a standardized protocol (https://meetnetten.be). This dataset contains site counts for 1 priority species (Triturus cristatus), as well as other amphibians observed during sampling. **Here it is published as a standardized Darwin Core Archive and includes** for each sampling event an eventID, date, location and sampling protocol (in the event core) and for each occurrence an occurrenceID, the number of recorded individuals, sex, status (present/absent) and scientific name (in the occurrence extension). **Issues with the dataset can be reported at** https://github.com/inbo/meetnetten-occurrences/issues
 
-### Paragraph 3 `Required`
+Checklist dataset [example](https://ipt.inbo.be/resource?r=alien-fishes-checklist):
 
-This paragraph contains a standard phrasing (that can be copy/pasted) regarding our open data approach:
+> The Checklist of non-native freshwater fishes in Flanders, Belgium **is a species checklist dataset published by** the Research Institute for Nature and Forest (INBO). It contains information on 23 alien fish species occurring in Flemish natural and semi-natural waterbodies, detected in sampling between 1992 and 2006. This species checklist was assessed within the framework of the Freshwater Fish Monitoring Network by Verreycken et al. (2007) and reassessed for Verreycken et al. (2018). **Here it is published as a standardized Darwin Core Archive and includes** for each species: the scientific name, kingdom, and stable taxon identifier (in the taxon core), the Dutch and English vernacular name (in the vernacular names extension), the year of first introduction and last assessment in Flanders (given as a year range in the event date in the distribution extension), coarse habitat information (in the species profile extension) and the pathway(s) of introduction, native range(s), and invasion stage in Flanders (in the description extension). The dataset can be used for researching and managing aquatic invasions or compiling regional and national registries of alien species. **Issues with the dataset can be reported at** https://github.com/trias-project/alien-fishes-checklist
 
-For INBO datasets:
+### Paragraph 2
+
+Paragraph 2 generally only applies to occurrence datasets, and describes how data are generalized and/or withheld, so users are informed of any significant information loss. [Example](https://ipt.inbo.be/resource?r=meetnetten-amfibieen-fuiken-occurrences):
+
+> Generalized and/or withheld information: as these are sensitive priority species, location information is generalized to 1, 5 or 10 km Universal Transverse Mercator (UTM) grid cells. Original locations are available upon request.
+
+### Paragraph 3
+
+This paragraph contains a standard phrasing regarding INBO usage norms and how to contact the people involved. It can be copy/pasted verbatim for INBO datasets, but can deviate a bit for other publishing organizations.
 
 > We have released this dataset to the public domain under a Creative Commons Zero waiver. We would appreciate it if you follow the INBO norms for data use (https://www.inbo.be/en/norms-data-use) when using the data. If you have any questions regarding this dataset, don't hesitate to contact us via the contact information provided in the metadata or via opendata@inbo.be.
 
-For TrIAS datasets:
+### Paragraph 4
 
-> We have released this dataset to the public domain under a Creative Commons Zero waiver. We would appreciate it if you follow the GBIF citation guidelines (https://www.gbif.org/citation-guidelines) when using the data. If you have any questions regarding this dataset, don't hesitate to contact us via the contact information provided in the metadata or via https://twitter.com/trias_project.
+Paragraph 4 acknowledges the project and/or funding. Examples:
 
-### Paragraph 4 `Share if available`
+[Meetnetten](https://ipt.inbo.be/resource?r=meetnetten-amfibieen-fuiken-occurrences) occurrence dataset:
 
-This paragraph includes an acknowledgement of the funding agency.
+> For all published Meetnetten.be datasets, see https://www.gbif.org/dataset/search?project_id=meetnetten.be
 
-Examples:
+[LifeWatch](https://ipt.inbo.be/resource?r=dieren-exoten-natuurpunt-occurrences) occurrence dataset:
 
-> The publication of this dataset was supported by the INBO as part of the Flemish contribution to LifeWatch.
+> The publication of this dataset is supported by INBO and funded by Research Foundation - Flanders (FWO) as part of the Belgian contribution to LifeWatch.
 
-> The bird tracking network generating these data is supported by the INBO and VLIZ as part of the Flemish contribution to LifeWatch.
+[TrIAS](https://ipt.inbo.be/resource?r=alien-fishes-checklist) checklist:
+
+> This dataset was published as open data for the TrIAS project (Tracking Invasive Alien Species http://trias-project.be, Vanderhoeven et al. 2017), with technical support provided by the Research Institute for Nature and Forest (INBO). It is selected as one of the authoritative sources for the compilation of a unified and reproducible checklist of alien species in Belgium.
