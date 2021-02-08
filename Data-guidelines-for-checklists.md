@@ -1,20 +1,24 @@
+Note: the recommendations below are mostly for thematic and regional checklists, not taxonomic descriptions.
+
+# Terms
+
 Term | Status
 --- | ---
 [taxonID](#taxonID) | Required
 [scientificNameID](#scientificNameID) | Share if available
-[acceptedNameUsageID](#acceptedNameUsageID) | Share if available (?) --> taxonomic checklist
-[parentNameUsageID](#acceptedNameUsageID) | Share if available (?) (depends on scope)
+[acceptedNameUsageID](#acceptedNameUsageID) | Share if available
+[parentNameUsageID](#acceptedNameUsageID) | Share if available
 originalNameUsageID | Do not use
-nameAccordingToID |
-namePublishedInID |
-taxonConceptID |
+nameAccordingToID | Do not use
+namePublishedInID | Do not use
+taxonConceptID | Do not use
 scientificName | Required
 acceptedNameUsage | Share if available
-parentNameUsage | Share if available (depends on scope)
-originalNameUsage |Do not use
-nameAccordingTo |Do not use
-namePublishedIn |Do not use
-namePublishedInYear |Do not use
+parentNameUsage | Share if available
+originalNameUsage | Do not use
+nameAccordingTo | Do not use
+namePublishedIn | Do not use
+namePublishedInYear | Do not use
 higherClassification | Do not use
 kingdom | Required
 phylum | Strongly recommended
@@ -22,17 +26,17 @@ class | Strongly recommended
 order | Strongly recommended
 family | Strongly recommended
 genus | Strongly recommended
-subgenus | Share if available
-specificEpithet | avoid use
-infraspecificEpithet | avoid use
+subgenus | Do not use
+specificEpithet | Avoid use
+infraspecificEpithet | Avoid use
 taxonRank | Required
 verbatimTaxonRank | Do not use
 scientificNameAuthorship | Avoid use
 vernacularName | Share if available
-nomenclaturalCode | Required
+nomenclaturalCode | Strongly recommended
 taxonomicStatus | Share if available
-nomenclaturalStatus | 
-taxonRemarks |
+nomenclaturalStatus | Do not use
+taxonRemarks | Avoid use
 
 ## taxonID
 
