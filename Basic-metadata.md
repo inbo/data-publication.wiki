@@ -12,3 +12,125 @@ Term | Status
 [Update frequency](#update-frequency) | Required
 [Data license](#data-license) | Required
 [Description](#description) | Required
+
+# Details
+
+## Shortname
+
+Format:
+
+- `dbcode-occurrences`: for occurrence and sampling-event datasets (which both contain occurrences)
+- `dbcode-checklist`: for checklist datasets
+
+The use of ~~`dbcode-events`~~ has been discontinued, because datasets might change format (Occurrence Core vs Event Core) and we want the shortname to be stable.
+
+Examples:
+
+```yaml
+watervogels-occurrences # dbcode + occurrences
+vis-inland-occurrences  # dbcode + subset + occurrences
+alien-fishes-checklist  # topic + checklist
+```
+
+## Title
+
+Format:
+
+- `DBCODE - Longer descriptive title of dataset in Flanders, Belgium`
+
+Examples:
+
+```
+ABV - Common breeding birds in Flanders, Belgium
+PINK - Amphibia monitoring for the permanent surveillance of coastal areas in Flanders, Belgium
+```
+
+## Publishing organization
+
+Is automatically set by the IPT.
+
+## Type
+
+Is automatically set by the IPT.
+
+```
+Occurrence
+Sampling event
+Checklist
+```
+
+## Subtype
+
+- `Observation`: for occurrence datasets
+- `Inventory thematic`: for invasive species checklists
+- `Inventory regional`: for regional checklists
+
+## Metadata language
+
+```
+English
+```
+
+## Data language
+
+```
+English
+```
+
+## Update frequency
+
+- `Not planned`: for dead datasets
+- `Annually` or other period: for ongoing monitoring
+- `As needed`: for datasets with irregular updates
+
+## Data license
+
+```
+Public domain (CC0 1.0)
+```
+
+For non-INBO dataset, the license should be discussed with the data owner. License should either be CC0 or CC-BY.
+
+## Description
+
+### Paragraph 1 `Required`
+
+_Note: this guidelines is not yet completed. Mention data paper reference (+ DOI) + end with something like: "Issues with the dataset can be reported at https://github.com/trias-project/alien-fishes-checklist"_
+
+Checklist example:
+
+> The _Checklist of non-native freshwater fishes in Flanders, Belgium_ is a species checklist dataset published by the Research Institute for Nature and Forest (INBO). It contains information on 23 alien fish species occurring in Flemish natural and semi-natural waterbodies, detected in sampling between 1992 and 2006. This species checklist was assessed within the framework of the Freshwater Fish Monitoring Network by Verreycken et al. (2007) and reassessed for Verreycken et al. (2018). Here it is published as a standardized Darwin Core Archive and includes for each species: the scientific name, kingdom, and stable taxon ID (in the taxon core), the Dutch and English vernacular name (in the vernacular names extension), the year of first introduction and last assessment in Flanders (given as a year range in the event date in the distribution extension), coarse habitat information (in the species profile extension) and the pathway(s) of introduction, native range(s), and invasion stage in Flanders (in the description extension). The dataset can be used for researching and managing aquatic invasions or compiling regional and national registries of alien species. Issues with the dataset can be reported at https://github.com/trias-project/alien-fishes
+
+### Paragraph 2 `Share if available`
+
+This paragraph contains information on withheld data, data generalizations and recommendations on data use (e.g. caveats for species modelling):
+
+Examples:
+
+> The following information is not included in the dataset and available upon request: outliers, temperature, speed, accelerometer data, GPS metadata (fix time, number of satellites used, vertical accuracy), bird biometrics data measured during tagging (bill length, bill depth, tarsus length, wing length, body mass), life history data (day of ringing, age, resightings by volunteers), as well as growth data of chicks.
+ 
+> Generalized and/or withheld information: location information is generalized to 5 x 5 km² Universal Transverse Mercator (UTM) grid cells. Observer name, exact XY-coordinates, toponyms, and photographs are not included in the published dataset, but are known in the source database.
+
+> Captured bullfrogs were almost always removed from the environment and humanely killed, while the other occurrences are recorded bycatch, which were released upon catch (see bibliography for detailed descriptions of the methods). Therefore, caution is advised when using these data for trend analysis, distribution range calculation, or other. 
+
+### Paragraph 3 `Required`
+
+This paragraph contains a standard phrasing (that can be copy/pasted) regarding our open data approach:
+
+For INBO datasets:
+
+> We have released this dataset to the public domain under a Creative Commons Zero waiver. We would appreciate it if you follow the INBO norms for data use (https://www.inbo.be/en/norms-data-use) when using the data. If you have any questions regarding this dataset, don't hesitate to contact us via the contact information provided in the metadata or via opendata@inbo.be.
+
+For TrIAS datasets:
+
+> We have released this dataset to the public domain under a Creative Commons Zero waiver. We would appreciate it if you follow the GBIF citation guidelines (https://www.gbif.org/citation-guidelines) when using the data. If you have any questions regarding this dataset, don't hesitate to contact us via the contact information provided in the metadata or via https://twitter.com/trias_project.
+
+### Paragraph 4 `Share if available`
+
+This paragraph includes an acknowledgement of the funding agency.
+
+Examples:
+
+> The publication of this dataset was supported by the INBO as part of the Flemish contribution to LifeWatch.
+
+> The bird tracking network generating these data is supported by the INBO and VLIZ as part of the Flemish contribution to LifeWatch.
