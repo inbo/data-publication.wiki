@@ -1,9 +1,9 @@
 Term | Status
 --- | ---
-taxonID | Required
-scientificNameID | Share if available
-acceptedNameUsageID | Share if available (?) --> taxonomic checklist
-parentNameUsageID | Share if available (?) (depends on scope)
+[taxonID](#taxonID) | Required
+[scientificNameID](#scientificNameID) | Share if available
+[acceptedNameUsageID](#acceptedNameUsageID) | Share if available (?) --> taxonomic checklist
+[parentNameUsageID](#acceptedNameUsageID) | Share if available (?) (depends on scope)
 originalNameUsageID | Do not use
 nameAccordingToID |
 namePublishedInID |
@@ -34,12 +34,6 @@ taxonomicStatus | Share if available
 nomenclaturalStatus | 
 taxonRemarks |
 
-# General 
-
-# Regional checklist
-
-# Taxonomical checklist
-
 ## taxonID
 
 Should be globally unique and preferably stable. GBIF uses the taxonID to assess if a (re)published taxon is a new one or one they already have. We therefore strongly recommend to choose a taxonID that is as globally unique and stable as possible. If such a taxon identifier is not present in the source data or the identifiers used there can easily change over time (e.g. numbered rows).
@@ -56,7 +50,18 @@ Scientific name and kingdom can be used as input for a _hash function_. This fun
 > - ...
 
 ## scientificNameID
+
 ## acceptedNameUsageID
+
+Generally only useful if taxonomic checklists:
+
+```yaml
+acceptedNameUsageID # ...
+acceptedNameUsage
+parentNameUsageID
+parentNameUsage
+```
+
 Share if an `acceptedNameUsage` is provided
 
 ## parentNameUsageID
