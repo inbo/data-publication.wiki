@@ -1,4 +1,4 @@
-Note: the recommendations below are mostly for thematic and regional checklists, not taxonomic descriptions.
+Note: these recommendations are mostly for **thematic and regional checklists**, not taxonomic descriptions.
 
 # Terms
 
