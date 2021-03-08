@@ -6,37 +6,37 @@ Term | Status
 --- | ---
 [taxonID](#taxonID) | Required
 [scientificNameID](#scientificNameID) | Share if available
-[acceptedNameUsageID](#acceptedNameUsageID) | Share if available
-[parentNameUsageID](#acceptedNameUsageID) | Share if available
+acceptedNameUsageID | Do not use
+parentNameUsageID | Do not use
 originalNameUsageID | Do not use
 nameAccordingToID | Do not use
 namePublishedInID | Do not use
 taxonConceptID | Do not use
-scientificName | Required
-acceptedNameUsage | Share if available
-parentNameUsage | Share if available
+[scientificName](#scientificName) | Required
+acceptedNameUsage | Do not use
+parentNameUsage | Do not use
 originalNameUsage | Do not use
 nameAccordingTo | Do not use
 namePublishedIn | Do not use
 namePublishedInYear | Do not use
 higherClassification | Do not use
-kingdom | Required
-phylum | Strongly recommended
-class | Strongly recommended
-order | Strongly recommended
-family | Strongly recommended
-genus | Strongly recommended
+[kingdom](#kingdom) | Required
+[phylum](#phylum) | Share if available
+[class](#class) | Share if available
+[order](#order) | Share if available
+[family](#family) | Share if available
+[genus](#genus) | Share if available
 subgenus | Do not use
-specificEpithet | Avoid use
-infraspecificEpithet | Avoid use
-taxonRank | Required
+specificEpithet | Do not use
+infraspecificEpithet | Do not use
+[taxonRank](#taxonRank) | Required
 verbatimTaxonRank | Do not use
-scientificNameAuthorship | Avoid use
-vernacularName | Share if available
-nomenclaturalCode | Strongly recommended
-taxonomicStatus | Share if available
+scientificNameAuthorship | Do not use
+[vernacularName](#vernacularName) | Share if available
+[nomenclaturalCode](#nomenclaturalCode) | Do not use
+taxonomicStatus | Do not use
 nomenclaturalStatus | Do not use
-taxonRemarks | Avoid use
+taxonRemarks | Do not use
 
 ## taxonID
 
