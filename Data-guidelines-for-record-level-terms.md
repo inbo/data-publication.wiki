@@ -20,7 +20,9 @@ Term | Status
 [basisOfRecord](#basisofrecord) | Required
 [informationWithheld](#informationwithheld) | Strongly recommended *
 [dataGeneralizations](#datageneralizations) | Required *
-[dynamicProperties](#dynamicproperties) | Avoid use
+[dynamicProperties](#dynamicproperties) | Avoid use 
+[identificationVerificationStatus] | Strongly recommended
+[institutionID] | recommended ROR id
 
 `*` Conditional, see Details section
 
