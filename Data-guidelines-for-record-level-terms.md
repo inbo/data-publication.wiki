@@ -20,6 +20,7 @@ Term | Status
 [basisOfRecord](#basisofrecord) | Required
 [informationWithheld](#informationwithheld) | Strongly recommended *
 [dataGeneralizations](#datageneralizations) | Required *
+[georeferenceRemarks](#georeferenceRemarks) | Recommended *
 [dynamicProperties](#dynamicproperties) | Suggested *
 [identificationVerificationStatus](#identificationVerificationStatus) | Strongly recommended
 
@@ -159,6 +160,14 @@ Example:
 
 ```
 Coordinates are generalized to a 5x5km UTM grid
+```
+
+##georeferenceRemarks
+
+Example:
+
+```
+Coordinates are centroid of used grid square
 ```
 
 ## dynamicProperties 
