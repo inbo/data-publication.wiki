@@ -23,7 +23,7 @@ Term | Status
 
 Should be globally unique, dataset-specific and ideally stable.
 
-If a low and a high resolution version of a dataset, in function of the Flemish Biodiversity Portal (VBP).
+If a low and a high resolution version of a dataset, in function of the Flemish Biodiversity Portal (VBP), include `SEN` in the eventIDs of the high resolution version.
 
 Example:
 
@@ -34,17 +34,13 @@ Example:
 
 Example:
 
-```
-WGS84
-```
+`WGS84` is recommended (instead of `EPSG:4326`).
 
 ## verbatimCoordinateSystem
 
 Example:
 
-```
-Belgian Lambert 72
-```
+`Belgian Lambert 72` is recommended (instead of `BD 72 / Belgian Lambert 72`).
 
 ## dynamicProperties 
 
