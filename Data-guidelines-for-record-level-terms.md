@@ -10,7 +10,7 @@ Term | Status
 [accessRights](#accessrights) | Strongly recommended
 [bibliographicCitation](#bibliographiccitation) | Do not use
 [references](#references) | Share if available
-[institutionID](#institutionid) | Avoid use
+[institutionID](#institutionid) | Recommended *
 [collectionID](#collectionid) | Do not use
 [datasetID](#datasetid) | Required *
 [institutionCode](#institutioncode) | Required
@@ -21,8 +21,7 @@ Term | Status
 [informationWithheld](#informationwithheld) | Strongly recommended *
 [dataGeneralizations](#datageneralizations) | Required *
 [dynamicProperties](#dynamicproperties) | Suggested *
-[identificationVerificationStatus] | Strongly recommended
-[institutionID] | recommended ROR id
+[identificationVerificationStatus](#identificationVerificationStatus) | Strongly recommended
 
 `*` Conditional, see Details section
 
@@ -164,7 +163,7 @@ Coordinates are generalized to a 5x5km UTM grid
 
 ## dynamicProperties 
 
-Suggested if high and low resolution versions of dataset in function of Flemish Biodiversity Portal (VBP).
+Suggested if high and low resolution versions of dataset in function of the Flemish Biodiversity Portal (VBP).
 
 Example:
 
@@ -173,3 +172,13 @@ Example:
 ```
 
 If included, format as JSON. Avoid use for organisms' measurements: then use [measurements or facts extension](http://rs.gbif.org/extension/dwc/measurements_or_facts.xml) instead.
+
+## identificationVerificationStatus
+
+Strongly recommended to optimally filter occurrences in the VBP.
+
+Example:
+
+```
+validated
+```
