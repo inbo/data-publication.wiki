@@ -13,6 +13,13 @@ Term | Status
 
 Should be globally unique and ideally stable.
 
+If a low and a high resolution version of a dataset, in function of the Flemish Biodiversity Portal (VBP), include `SEN` in the occurrenceIDs of the high resolution version.
+
+Example:
+
+* `MBAG:MAS:15060778` (in lowres) 
+* `MBAG:MAS:SEN:15060778` (in highres) 
+
 ## locality
 
 Place name or locality description. Can be verbatim or corrected.
