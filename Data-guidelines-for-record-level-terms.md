@@ -11,7 +11,7 @@ Term | Status
 [bibliographicCitation](#bibliographiccitation) | Do not use
 [references](#references) | Share if available
 [institutionID](#institutionid) | Recommended *
-[collectionID](#collectionid) | Do not use
+[collectionID](#collectionid) | Share if available
 [datasetID](#datasetid) | Required *
 [institutionCode](#institutioncode) | Required
 [collectionCode](#collectioncode) | Strongly recommended *
@@ -93,7 +93,7 @@ https://ror.org/00j54wy13
 
 ## collectionID 
 
-We hardly have any collection information, so do not use.
+In negotiation. Share if available: for instance the GRSciColl UUID, the UUID of the collection given by the GBIF Registry, could be used.
 
 ## datasetID 
 
@@ -174,7 +174,7 @@ Coordinates are centroid of used grid square
 
 ## dynamicProperties 
 
-Suggested if high and low resolution versions of dataset in function of the Flemish Biodiversity Portal (VBP).
+Suggested if a low and a high resolution version of a dataset in function of the Flemish Biodiversity Portal (VBP).
 
 Example:
 
