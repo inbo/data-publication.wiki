@@ -27,9 +27,8 @@ If a low and a high resolution version of a dataset, in function of the Flemish 
 
 Example:
 
-`MBAG:MAS:2018-04-05:VL0055:009` (in lowres) 
-
-`MBAG:MAS:SEN:2018-04-05:VL0055:009` (in highres) 
+* `MBAG:MAS:2018-04-05:VL0055:009` (in lowres) 
+* `MBAG:MAS:SEN:2018-04-05:VL0055:009` (in highres) 
 
 ## geodeticDatum
 
