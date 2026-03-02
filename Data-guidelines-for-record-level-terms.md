@@ -162,7 +162,9 @@ Example:
 Coordinates are generalized to a 5x5km UTM grid
 ```
 
-##georeferenceRemarks
+## georeferenceRemarks
+
+Recommended if data are generalized.
 
 Example:
 
