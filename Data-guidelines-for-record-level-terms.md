@@ -20,7 +20,7 @@ Term | Status
 [basisOfRecord](#basisofrecord) | Required
 [informationWithheld](#informationwithheld) | Strongly recommended *
 [dataGeneralizations](#datageneralizations) | Required *
-[dynamicProperties](#dynamicproperties) | Avoid use 
+[dynamicProperties](#dynamicproperties) | Suggested *
 [identificationVerificationStatus] | Strongly recommended
 [institutionID] | recommended ROR id
 
@@ -83,7 +83,13 @@ http://waarnemingen.be/waarneming/view/113530380
 
 ## institutionID 
 
-There is no single, widely-used registry for institutions, so avoid use.
+The recommended, widely-used registry for institutions is the Research Organization Registry (ROR).
+
+Example:
+
+```
+https://ror.org/00j54wy13
+```
 
 ## collectionID 
 
@@ -158,4 +164,12 @@ Coordinates are generalized to a 5x5km UTM grid
 
 ## dynamicProperties 
 
-Avoid use. Use [measurements or facts extension](http://rs.gbif.org/extension/dwc/measurements_or_facts.xml) instead. If included, format as JSON.
+Suggested if high and low resolution versions of dataset in function of Flemish Biodiversity Portal (VBP).
+
+Example:
+
+```
+{"rbac":true,"rbac_allowed":"HIGHRES"}
+```
+
+If included, format as JSON. Avoid use for organisms' measurements: then use [measurements or facts extension](http://rs.gbif.org/extension/dwc/measurements_or_facts.xml) instead.
