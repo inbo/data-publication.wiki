@@ -30,13 +30,19 @@ subgenus | Do not use
 specificEpithet | Do not use
 infraspecificEpithet | Do not use
 [taxonRank](#taxonRank) | Required
-verbatimTaxonRank | Do not use
+[verbatimTaxonRank](#verbatimTaxonRank) | Recommended *
+[identificationQualifier](#identificationQualifier) | Recommended *
+[verbatimIdentification](#verbatimIdentification) | Recommended *
 scientificNameAuthorship | Do not use
 [vernacularName](#vernacularName) | Share if available
 [nomenclaturalCode](#nomenclaturalCode) | Do not use
 taxonomicStatus | Do not use
 nomenclaturalStatus | Do not use
 taxonRemarks | Do not use
+
+* Conditional, see Details section
+
+# Details
 
 ## taxonID
 
@@ -96,6 +102,20 @@ Required. The taxonomic rank of the most specific name in the scientificName. Re
 ## vernacularName
 ## nomenclaturalCode
 
+## verbatimTaxonRank
+
+Recommended if identification is a 'species aggregate' indicating some similar looking species, possibly within the same genus, for instance Mustela nivalis/erminea (https://www.gbif.org/occurrence/5921138995)  
+> e.g. species aggregate
+
+## identificationQualifier
+
+Recommended if identification is a 'species aggregate' indicating some similar looking species, possibly within the same genus, for instance Mustela nivalis/erminea (https://www.gbif.org/occurrence/5921138995)  
+> e.g. species aggregate
+
+## verbatimIdentification
+
+Recommended if identification is different than the taxon name mentioned in scientificName, especially in case of a 'species aggregate' indicating some similar looking species, possibly within the same genus, for instance Mustela nivalis/erminea (https://www.gbif.org/occurrence/5921138995)  
+> e.g. Mustela nivalis/erminea
 
 
 
