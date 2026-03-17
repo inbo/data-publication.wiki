@@ -174,13 +174,10 @@ Coordinates are centroid of used grid square
 
 ## dynamicProperties 
 
-Suggested if a low and a high resolution version of a dataset in function of the Flemish Biodiversity Portal (VBP).
+Suggested if a low and a high resolution version of a dataset in function of the Flemish Biodiversity Portal (VBP):
 
-Example:
-
-```
-{"rbac":true,"rbac_allowed":"HIGHRES"}
-```
+* `{"rbac":false,"rbac_allowed":"HIGHRES"}` for the low resolution version
+* `{"rbac":true,"rbac_allowed":"HIGHRES"}` for the high resolution version
 
 If included, format as JSON. Avoid use for organisms' measurements: then use [measurements or facts extension](http://rs.gbif.org/extension/dwc/measurements_or_facts.xml) instead.
 
