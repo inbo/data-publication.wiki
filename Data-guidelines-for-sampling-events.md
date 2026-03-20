@@ -15,7 +15,7 @@ Term | Status
 [verbatimCoordinateSystem](#verbatimCoordinateSystem) | Share if available
 [dynamicProperties](#dynamicProperties) | Required * 
 
- * Conditional, see Details section
+`*` Conditional, see Details section
 
 # Details
 
@@ -27,8 +27,8 @@ If a low and a high resolution version of a dataset is appropriate in function o
 
 Example:
 
-* `MBAG:MAS:2018-04-05:VL0055:009` (in lowres) 
-* `MBAG:MAS:SEN:2018-04-05:VL0055:009` (in highres) 
+* `MBAG:MAS:2018-04-05:VL0055:009` in the low resolution version 
+* `MBAG:MAS:SEN:2018-04-05:VL0055:009` in the high resolution version
 
 ## geodeticDatum
 
@@ -48,7 +48,7 @@ Required in case of a low and a high resolution version of a dataset in function
 
 Example:
 
-* `{"rbac":false,"rbac_allowed":"HIGHRES"}` (in lowres)
-* `{"rbac":true,"rbac_allowed":"HIGHRES"}` (in highres) 
+* `{"rbac":false,"rbac_allowed":"HIGHRES"}` in the low resolution version
+* `{"rbac":true,"rbac_allowed":"HIGHRES"}` in the high resolution version
 
 If included, format as JSON. 
