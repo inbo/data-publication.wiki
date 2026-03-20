@@ -21,7 +21,7 @@ Term | Status
 [informationWithheld](#informationwithheld) | Strongly recommended *
 [dataGeneralizations](#datageneralizations) | Required *
 [georeferenceRemarks](#georeferenceRemarks) | Recommended *
-[dynamicProperties](#dynamicproperties) | Suggested *
+[dynamicProperties](#dynamicproperties) | Required *
 [identificationVerificationStatus](#identificationVerificationStatus) | Strongly recommended
 
 `*` Conditional, see Details section
@@ -150,7 +150,14 @@ Occurrence
 
 ## informationWithheld 
 
-Strongly recommended if substantial information is withheld (measurements, etc.). Only use the value “see metadata” and indicate in [second paragraph of description](https://github.com/inbo/data-publication/wiki/Metadata-guidelines#paragraph-2-share-if-available).
+Strongly recommended if substantial information is withheld (measurements, location, etc.). 
+
+Examples:
+
+* `original locations available upon request`
+* `see metadata`
+
+If mapped, indicate it in [second paragraph of description](https://github.com/inbo/data-publication/wiki/Basic-metadata#paragraph-2).
 
 ## dataGeneralizations 
 
@@ -174,7 +181,7 @@ Coordinates are centroid of used grid square
 
 ## dynamicProperties 
 
-Suggested if a low and a high resolution version of a dataset in function of the Flemish Biodiversity Portal (VBP):
+Required if a low and a high resolution version of a dataset is appropriate in function of the Flemish Biodiversity Portal (VBP):
 
 * `{"rbac":false,"rbac_allowed":"HIGHRES"}` for the low resolution version
 * `{"rbac":true,"rbac_allowed":"HIGHRES"}` for the high resolution version
@@ -183,10 +190,9 @@ If included, format as JSON. Avoid use for organisms' measurements: then use [me
 
 ## identificationVerificationStatus
 
-Strongly recommended to optimally filter occurrences in the VBP.
+Strongly recommended, controlled vocabulary to optimally filter occurrences in the VBP.
 
-Example:
+Examples:
 
-```
-validated
-```
+* `validated`
+* `validated, high probability`
