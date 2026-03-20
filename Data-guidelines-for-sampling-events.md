@@ -13,9 +13,9 @@ Term | Status
 [geodeticDatum](#geodeticDatum) | Strongly recommended
 [coordinateUncertaintyInMeters](#coordinateUncertaintyInMeters) | Strongly recommended
 [verbatimCoordinateSystem](#verbatimCoordinateSystem) | Share if available
-[dynamicProperties](#dynamicProperties) | Suggested * 
+[dynamicProperties](#dynamicProperties) | Required * 
 
-* Conditional, see Details section
+ * Conditional, see Details section
 
 # Details
 
@@ -23,7 +23,7 @@ Term | Status
 
 Should be globally unique, dataset-specific and ideally stable.
 
-If a low and a high resolution version of a dataset, in function of the Flemish Biodiversity Portal (VBP), include `SEN` in the eventIDs of the high resolution version.
+If a low and a high resolution version of a dataset is appropriate in function of the Flemish Biodiversity Portal (VBP), include `SEN` in the eventIDs of the high resolution version.
 
 Example:
 
@@ -44,12 +44,11 @@ Example:
 
 ## dynamicProperties 
 
-Suggested if a low and a high resolution version of a dataset in function of VBP.
+Required in case of a low and a high resolution version of a dataset in function of VBP.
 
 Example:
 
-```
-{"rbac":true,"rbac_allowed":"HIGHRES"}
-```
+* `{"rbac":false,"rbac_allowed":"HIGHRES"}` (in lowres)
+* `{"rbac":true,"rbac_allowed":"HIGHRES"}` (in highres) 
 
 If included, format as JSON. 
