@@ -64,7 +64,7 @@ The scientific name and kingdom can be used as input for a _hash function_. This
 > - `http://species.gbif.org/abies_alba_1753`
 
 ## scientificNameID
-If identified organism occurs in marine or brackish environment, it's relevant to technically facilitate uptake in OBIS by filling in its unique persistent identifier from the World Register of Marine Species (WoRMS) in urn format. For instance, for this occurrence of __Ensis ensis__ (https://www.gbif.org/occurrence/3024789732), its WoRMS urn is filled in (cf. https://www.marinespecies.org/aphia.php?p=taxdetails&id=140733):
+If identified organism occurs in marine or brackish environment, it's relevant to technically facilitate uptake in OBIS by filling in its unique persistent identifier from the World Register of Marine Species (WoRMS) in urn format. For instance, for this occurrence of _Ensis ensis_ (https://www.gbif.org/occurrence/3024789732), its WoRMS urn is filled in (cf. https://www.marinespecies.org/aphia.php?p=taxdetails&id=140733):
 > e.g. urn:lsid:marinespecies.org:taxname:140733
 
 ## scientificName
